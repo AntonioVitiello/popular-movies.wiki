@@ -12,8 +12,10 @@ TMDB_API_KEY="your-pi-key-value-abcd1234567890"
 Environment variable is made up of a key and a value of this form:
 TMDB_API_KEY="your-pi-key-value-abcd1234567890"
 
-I would also like to point out that in this project I have used an image from https://goo.gl/ccLeWY like placeholder and like launcher icon.
-
+I would also like to point out that in this project I have used an image from: http://www.freegreatdesign.com/vector/film-element-vector-material-4-5749
+used like error placeholder
+and others free images from:
+https://pixabay.com/it/
 
 ### Udacity Honor Code
 
@@ -23,15 +25,19 @@ I have correctly attributed all code obtained from other sources, such as websit
 
 I understand that Udacity will check my submission for plagiarism and that failure to adhere to the [Udacity Honor Code](https://udacity.zendesk.com/hc/en-us/articles/210667103-What-is-the-Udacity-Honor-Code) may result in the cancellation of my enrollment.
 
-![Home section](https://github.com/AntonioVitiello/popular-movies/blob/master/screenshot/Home.png)&nbsp;
-![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/screenshot/Home_02.png)
 
-![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/screenshot/Home_Landscape.png)
+![Home section](https://github.com/AntonioVitiello/popular-movies/blob/master/art/Home.png)
+![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/art/Home_02.png)
 
-![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/screenshot/Detail.png)&nbsp;
-![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/screenshot/Detail_02.png)
+![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/art/Home_Landscape.png)
 
-![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/screenshot/Trailers.png)&nbsp;
-![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/screenshot/Reviews.png)
+![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/art/Detail.png)
+![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/art/Detail_02.png)
 
-![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/screenshot/Trailers_Landscape.png)
+![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/art/Trailers.png)
+![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/art/Reviews.png)
+
+![Detail section](https://github.com/AntonioVitiello/popular-movies/blob/master/art/Trailers_Landscape.png)
+
+![Home section](https://github.com/AntonioVitiello/popular-movies/blob/master/art/Step2_video.gif)
+
